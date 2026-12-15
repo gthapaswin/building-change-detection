@@ -1,0 +1,27 @@
+# Data and weights are large and are not committed
+data/raw/*
+!data/raw/.gitkeep
+checkpoints/*
+!checkpoints/.gitkeep
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+.pytest_cache/
+
+# OS / editors
+.DS_Store
+.vscode/
+.idea/
+
+# Gradio temp files
+flagged/
+.gradio/
+
+# Personal notes and planning files: kept on this machine only
+LEARNING_NOTES.md
+CLAUDE.md
+.claude/

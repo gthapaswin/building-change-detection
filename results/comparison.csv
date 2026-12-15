@@ -1,0 +1,4 @@
+model,precision,recall,f1,iou,params_millions,ms_per_tile,device
+Baseline 0: pixel difference,0.143,0.123,0.133,0.071,0.000,8.296,cpu
+A: early fusion,0.876,0.897,0.887,0.796,24.446,40.242,Tesla T4
+B: Siamese,0.899,0.910,0.904,0.825,25.494,54.984,Tesla T4

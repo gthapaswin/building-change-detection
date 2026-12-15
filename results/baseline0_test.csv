@@ -1,0 +1,2 @@
+model,threshold,precision,recall,f1,iou,params_millions,ms_per_tile,device
+baseline0,90,0.1434,0.1233,0.1326,0.0710,0.0000,8.2964,cpu

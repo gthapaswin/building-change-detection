@@ -1,0 +1,14 @@
+{
+  "id": "thapaswing/building-change-detection-train",
+  "title": "building-change-detection-train",
+  "code_file": "run_kaggle.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_internet": true,
+  "machine_shape": "NvidiaTeslaT4",
+  "dataset_sources": ["thapaswing/building-change-detection-code"],
+  "competition_sources": [],
+  "kernel_sources": []
+}

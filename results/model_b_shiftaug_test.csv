@@ -1,0 +1,2 @@
+model,precision,recall,f1,iou,params_millions,ms_per_tile,device
+model_b_shiftaug,0.8177,0.9300,0.8702,0.7703,25.4942,52.5515,Tesla T4

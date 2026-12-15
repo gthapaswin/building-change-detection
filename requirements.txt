@@ -1,0 +1,15 @@
+# Pinned so results are reproducible. Training targets one CUDA GPU (T4, Colab/Kaggle);
+# on Colab, keep its preinstalled torch/torchvision if they are close to these versions.
+torch==2.5.1
+torchvision==0.20.1
+segmentation-models-pytorch==0.3.4
+albumentations==1.4.21
+opencv-python==4.10.0.84
+numpy==1.26.4
+pandas==2.2.3
+matplotlib==3.9.2
+gradio==5.4.0
+huggingface-hub==0.26.2  # gradio 5.4 needs HfFolder, removed in huggingface-hub 1.0
+pydantic==2.10.6         # gradio 5.4 crashes on startup with pydantic >= 2.11
+pytest==8.3.3
+jupyter==1.1.1

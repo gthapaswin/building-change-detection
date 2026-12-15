@@ -1,0 +1,2 @@
+model,precision,recall,f1,iou,params_millions,ms_per_tile,device
+model_a,0.8761,0.8975,0.8867,0.7965,24.4458,40.2424,Tesla T4

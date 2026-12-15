@@ -1,0 +1,5 @@
+bucket,size_m2,objects,detected,detection_rate
+small,< 184,2739,2426,0.8857
+medium,184-250,2365,2333,0.9865
+large,> 250,1923,1884,0.9797
+all,any,7027,6643,0.9454
